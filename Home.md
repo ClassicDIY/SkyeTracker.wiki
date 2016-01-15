@@ -9,5 +9,7 @@ Knowing the latitude, longitude and the date/time, the software calculates the a
 
 ![](https://farrelltonsolar.files.wordpress.com/2013/05/screenshot_20151228-124113.png)
 
+![](https://farrelltonsolar.files.wordpress.com/2013/05/img_20151129_100732.jpg)
+
 ![PCB](https://farrelltonsolar.files.wordpress.com/2013/05/pcb-top.png)
 
