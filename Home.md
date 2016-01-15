@@ -1,7 +1,13 @@
 Welcome to the SkyeTracker wiki!
 
+This project is is based on a arduino nano, it uses a pair of linear actuators to move a set of solar panel so that they face the sun throughout the day.
+
+Knowing the latitude, longitude and the date/time, the software calculates the azimuth and elevation of the sun. The system is setup and calibrated using an android app that communicates with the device using the bluetooth interface.
+
+
 ![sunset](https://farrelltonsolar.files.wordpress.com/2015/03/sunset.jpg)
 
 ![](https://farrelltonsolar.files.wordpress.com/2013/05/screenshot_20151228-124113.png)
 
+![PCB](https://farrelltonsolar.files.wordpress.com/2013/05/pcb-top.png)
 
