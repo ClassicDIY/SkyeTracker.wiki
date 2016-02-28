@@ -16,6 +16,4 @@ Knowing the latitude, longitude and the date/time, the software calculates the a
 
 ![PCB](https://farrelltonsolar.files.wordpress.com/2013/05/pcb-top.png)
 
-<p align="center">
-  <img src="./Pictures/SkyeTracker_bb.PNG" width="500"/>
-</p>
+![](https://github.com/graham22/SkyeTracker/blob/master/Pictures/Fritzing.PNG)
