@@ -12,7 +12,7 @@ Knowing the latitude, longitude and the date/time, the software calculates the a
 
 ![](https://github.com/graham22/SkyeTracker/blob/master/Pictures/V8%20Circuit.png)
 
-![](https://farrelltonsolar.files.wordpress.com/2013/05/img_20151129_100732.jpg)
+![](https://github.com/graham22/SkyeTracker/blob/master/Pictures/Location%20Tab.png)
 
 ![PCB](https://farrelltonsolar.files.wordpress.com/2013/05/pcb-top.png)
 
