@@ -10,10 +10,10 @@ Knowing the latitude, longitude and the date/time, the software calculates the a
 
 ![sunset](https://farrelltonsolar.files.wordpress.com/2015/03/sunset.jpg)
 
+![Assembly](https://github.com/graham22/SkyeTracker/blob/master/Pictures/IMG_20140806_150709.jpg)
+
 ![](https://github.com/graham22/SkyeTracker/blob/master/Pictures/V8%20Circuit.png)
 
 ![](https://github.com/graham22/SkyeTracker/blob/master/Pictures/Location%20Tab.png)
-
-![PCB](https://farrelltonsolar.files.wordpress.com/2013/05/pcb-top.png)
 
 ![](https://github.com/graham22/SkyeTracker/blob/master/Pictures/Fritzing.PNG)
