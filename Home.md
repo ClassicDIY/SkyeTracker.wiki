@@ -14,6 +14,10 @@ Knowing the latitude, longitude and the date/time, the software calculates the a
 
 ![](https://github.com/graham22/SkyeTracker/blob/master/Pictures/V8%20Circuit.png)
 
-![](https://github.com/graham22/SkyeTracker/blob/master/Pictures/Location%20Tab.png)
+![Info](https://github.com/graham22/SkyeTracker/blob/master/Pictures/Info%20Tab.png)
+
+![Location](https://github.com/graham22/SkyeTracker/blob/master/Pictures/Location%20Tab.png)
+
+Prototype circuit
 
 ![](https://github.com/graham22/SkyeTracker/blob/master/Pictures/Fritzing.PNG)
