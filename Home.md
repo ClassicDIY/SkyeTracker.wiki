@@ -3,10 +3,20 @@ Welcome to the SkyeTracker wiki!
 Solar Tracking System using Astronomical Equations.
 Astronomical equations find the sun locations relative to the tracker in any chosen location on earth.
 
-This project is based on a arduino nano, it uses a pair of linear actuators to move a set of solar panel so that they face the sun throughout the day. The system is setup and calibrated using an android app that communicates with the device using the bluetooth interface.
+This project is based on an Arduino Nano, it uses a pair of linear actuators to move a set of solar panel so that they face the sun throughout the day. The system is setup and calibrated using an Android app that communicates with the device using the Bluetooth interface.
 
 The circuit includes a LM2596-12 buck regulator to supply a steady 12v to a L298 dual Full H Bridge Motor Controller. The unit is intended to be used with a 24V solar system.
 Support for an anemometer is included to detect high winds speeds that will move the array to a horizontal position to avoid wind damage.
+
+## Parts
+
+- 2 x [Linear Actuator](https://www.ebay.com/itm/Electric-Linear-Actuator-DC-12V-24V-Motor-2-18-Stroke-Auto-Marine-Robotics-3A/142889801236)
+- [Arduino Nano v3.0](https://www.ebay.com/itm/MINI-USB-Nano-V3-0-ATmega328P-CH340G-5V-16M-Micro-controller-board-for-Arduino/312870669020)
+- [LM2596-12 Buck Regulator](https://www.ebay.com/itm/DC-DC-LM2596-Adjustable-Buck-Converter-Step-Down-Module-Power-Supply-1-23V-30V/312870654440)
+- [L298 dual Full H Bridge Motor Controller](https://www.ebay.com/itm/Stepper-Motor-Drive-Controller-Board-Module-L298N-Dual-H-Bridge-DC-For-Arduino/170926726867)
+- [Anemometer Wind Speed Sensor](https://www.adafruit.com/product/1733)
+- [DS1307 Realtime Clock](https://www.ebay.com/itm/Arduino-I2C-RTC-DS1307-AT24C32-Real-Time-Clock-Module-For-AVR-ARM-PIC-SMD/170910326110)
+- [HC-06 Bluetooth adapter](https://www.ebay.com/itm/1PCS-Slave-HC-06-Wireless-Bluetooth-Transeiver-RF-Master-Module-for-Arduino/201415076859)
 
 ![sunset](https://farrelltonsolar.files.wordpress.com/2015/03/sunset.jpg)
 
