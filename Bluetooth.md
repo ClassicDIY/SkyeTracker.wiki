@@ -16,3 +16,12 @@ Cf|{"d":true,"a":45.936527,"o":-75.091255,"e":90,"w":270,"n":0,"x":90,"lh":12,"l
 | `d` | `true` if the system uses dual-axis, `false` for single-axis systems |
 | `a` | Latitude |
 | `o` | Longitude |
+| `e` | East azimuth |
+| `w` | West azimuth |
+| `n` | Minimum elevation |
+| `x` | Maximum elevation |
+| `lh` | Length of the horizontal actuator (in inches) |
+| `lv` | Length of the vertical actuator (in inches) |
+| `sh` | Speed of the horizontal actuator |
+| `sv` | Speed of the vertical actuator |
+| `an` | `true` if system uses an anemometer, `false` otherwise |
