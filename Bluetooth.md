@@ -26,6 +26,18 @@ Cf|{"d":true,"a":45.936527,"o":-75.091255,"e":90,"w":270,"n":0,"x":90,"lh":12,"l
 | `sv` | Speed of the vertical actuator |
 | `an` | `true` if system uses an anemometer, `false` otherwise |
 
+## Date and Time
+
+Date and time information is broadcast using the following format:
+
+```
+Dt|{"sT":0}
+```
+
+| Property | Description |
+| --- | --- |
+| `sT` | Seconds in unixtime |
+
 ## Wind
 
 When the anemometer is enabled, additional wind data is available using the following format:
