@@ -25,3 +25,17 @@ Cf|{"d":true,"a":45.936527,"o":-75.091255,"e":90,"w":270,"n":0,"x":90,"lh":12,"l
 | `sh` | Speed of the horizontal actuator |
 | `sv` | Speed of the vertical actuator |
 | `an` | `true` if system uses an anemometer, `false` otherwise |
+
+## Wind
+
+When the anemometer is enabled, additional wind data is available using the following format:
+
+```
+Wind|{"sT":0,"sC":0,"sH":0}
+```
+
+| Property | Description |
+| --- | --- |
+| `sT` | Seconds in unixtime |
+| `sC` | Current wind speed |
+| `sH` | Last high wind speed |
