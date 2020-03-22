@@ -38,6 +38,26 @@ Dt|{"sT":0}
 | --- | --- |
 | `sT` | Seconds in unixtime |
 
+## Position
+
+Position data uses the following format:
+
+```
+Po|{"aZ":0.00,"hP":0.00,"aE":0.00,"vP":0.00,"dk":true,"sZ":0.00,"sE":0.00,"tS":1,"tE":0}
+```
+
+| Property | Description |
+| --- | --- |
+| `aZ` | Azimuth (in degrees) |
+| `hP` | Horizontal position |
+| `aE` | Elevation (in degrees) |
+| `vP` | Elevation (in degrees) |
+| `dk` | `true` if it's dark outside, `false` otherwise |
+| `sZ` | Sun azimuth |
+| `sE` | Sun elevation |
+| `tS` | Tracker state |
+| `tE` | Tracker status |
+
 ## Wind
 
 When the anemometer is enabled, additional wind data is available using the following format:
