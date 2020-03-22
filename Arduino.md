@@ -6,6 +6,7 @@ The circuit for Arduino includes a LM2596-12 buck regulator to supply a steady 1
 
 You'll need the following parts:
 
+- Arduino board
 - 2 x [Linear Actuator](https://www.ebay.com/itm/Electric-Linear-Actuator-DC-12V-24V-Motor-2-18-Stroke-Auto-Marine-Robotics-3A/142889801236)
 - [L298 dual Full H Bridge Motor Controller](https://www.ebay.com/itm/Stepper-Motor-Drive-Controller-Board-Module-L298N-Dual-H-Bridge-DC-For-Arduino/170926726867)
 - [Anemometer Wind Speed Sensor](https://www.adafruit.com/product/1733)
