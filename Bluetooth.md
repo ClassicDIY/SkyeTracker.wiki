@@ -71,3 +71,28 @@ Wind|{"sT":0,"sC":0,"sH":0}
 | `sT` | Seconds in unixtime |
 | `sC` | Current wind speed |
 | `sH` | Last high wind speed |
+
+## Commands
+
+The SkyeTracker device can be controlled from external applications like the Android app.
+
+| Name | Description |
+| --- | --- |
+| `Track` | Start tracking |
+| `Cycle` | ?? |
+| `Stop` | Stop tracking and actuators |
+| `Park` | ?? |
+| `Protect` | ?? |
+| `GetConfiguration` | Retrieve the device configuration |
+| `GetDateTime` | Get device unix time |
+| `SetDateTime` | Set device unix time |
+| `BroadcastPosition` | Start broadcasting device position |
+| `StopBroadcast` | Stop broadcasting device position |
+| `SetC` | Update configuration |
+| `SetA` | Update size/speed of horizontal and vertical actuators |
+| `SetL` | Update limits |
+| `MoveTo` | Move in direction |
+| `East` | Move towards east |
+| `West` | Move towards west |
+| `Up` | Move up |
+| `Down` | Move down |
