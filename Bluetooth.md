@@ -79,13 +79,10 @@ The SkyeTracker device can be controlled from external applications like the And
 | Name | Description |
 | --- | --- |
 | `Track` | Start tracking |
-| `Cycle` | Is a test mode, speed the tracking up so that one hour is every 5
-seconds. Used for adjusting stoppers and cable ties etc. |
+| `Cycle` | Is a test mode, speed the tracking up so that one hour is every 5 seconds. Used for adjusting stoppers and cable ties etc. |
 | `Stop` | Stop tracking and actuators |
 | `Park` | Move panels to 180 degrees azimuth and 45 degrees elevation |
-| `Protect` | Move panels to 180 degrees azimuth and 90 degrees elevation,
-facing straight up to minimize wind force on tracker, triggered by
-anemometer. |
+| `Protect` | Move panels to 180 degrees azimuth and 90 degrees elevation, facing straight up to minimize wind force on tracker, triggered by anemometer. |
 | `GetConfiguration` | Retrieve the device configuration |
 | `GetDateTime` | Get device unix time |
 | `SetDateTime` | Set device unix time |
