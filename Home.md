@@ -12,6 +12,11 @@ Support for an anemometer is included to detect high winds speeds that will move
 
 There are implementations for both [Arduino](https://github.com/graham22/SkyeTracker/wiki/Arduino) and [ESP32](https://github.com/graham22/SkyeTracker/wiki/ESP32) devices.
 
+Also see:
+
+- [Bluetooth](https://github.com/graham22/SkyeTracker/wiki/Bluetooth)
+- [WIFI](https://github.com/graham22/SkyeTracker/wiki/WIFI)
+
 ## Images
 
 ![sunset](https://farrelltonsolar.files.wordpress.com/2015/03/sunset.jpg)
