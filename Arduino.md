@@ -21,8 +21,8 @@ Device Pin | Arduino |
 DS1307 SDA | A4 |
 DS1307 SCL | A5 |
 Anemometer Signal | A3 |
-HS-06 Bluetooth `RXD` | 12 |
-HS-06 Bluetooth `TXD` | 13 |
+HS-06 Bluetooth `RXD` | 1|
+HS-06 Bluetooth `TXD` | 0|
 L298 Motor Controller - Enable1 | 7 |
 L298 Motor Controller - IN1 | 2 |
 L298 Motor Controller - IN2 | 3 |
