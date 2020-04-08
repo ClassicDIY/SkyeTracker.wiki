@@ -32,4 +32,4 @@ L298 Motor Controller - IN4 | 5 |
 
 ## Prototype circuit
 
-![](https://github.com/ClassicDIY/SkyeTracker/tree/master/Pictures/Fritzing.PNG)
+![](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Fritzing.PNG)
