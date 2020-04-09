@@ -19,7 +19,7 @@ Also see:
 
 ## Images
 
-![sunset](https://farrelltonsolar.files.wordpress.com/2015/03/sunset.jpg)
+![sunset](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/AssembledWithAnemometer.jpg)
 
 ![Assembly](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/IMG_20140806_150709.jpg)
 
