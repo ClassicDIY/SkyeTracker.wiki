@@ -22,3 +22,5 @@ There are implementations for both [Arduino](https://github.com/ClassicDIY/SkyeT
 
 ![Move](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Move%20Tab.png)
 
+![PCB](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/pcb.png)
+
