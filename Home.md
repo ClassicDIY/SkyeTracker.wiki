@@ -23,7 +23,7 @@ There are implementations for both [Arduino](https://github.com/ClassicDIY/SkyeT
 </p>
 
 <p align="center">
-  <img src="../../Pictures/Info%20Tab.jpg" width="400"/>
+  <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Info%20Tab.jpg" width="400"/>
 </p>
 
 <p align="center">
