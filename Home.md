@@ -14,6 +14,26 @@ There are implementations for both [Arduino](https://github.com/ClassicDIY/SkyeT
 
 ## Images
 
+<p align="center">
+  <img src="./Pictures/AssembledWithAnemometer.jpg" width="400"/>
+</p>
+
+<p align="center">
+  <img src="./Pictures/IMG_20140806_150709.jpg" width="400"/>
+</p>
+
+<p align="center">
+  <img src="./Pictures/Info%20Tab.jpg" width="400"/>
+</p>
+
+<p align="center">
+  <img src="./Pictures/Move%20Tab.jpg" width="400"/>
+</p>
+
+<p align="center">
+  <img src="./Pictures/pcb.png" width="400"/>
+</p>
+
 ![CompletedAssembly](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/AssembledWithAnemometer.jpg)
 
 ![PartialAssembly](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/IMG_20140806_150709.jpg)
