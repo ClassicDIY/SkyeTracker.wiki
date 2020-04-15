@@ -3,9 +3,12 @@ This page describes the serialization protocol that the Bluetooth communication 
 The SkyeTracker device (e.g. Arduino or ESP32) uses Bluetooth to control system settings
 and send out updates to the Android SkyeTracker app.
 
+## SkyeTracker app
+
 <a href='https://play.google.com/store/apps/details?id=com.skye.skyetracker&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width=200/></a>
 
 <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Move%20Tab.png" alt="SkyeTracker App" width="400">
+
 ## Configuration
 
 The configuration data uses the following format:
