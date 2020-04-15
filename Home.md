@@ -23,24 +23,14 @@ There are implementations for both [Arduino](https://github.com/ClassicDIY/SkyeT
 </p>
 
 <p align="center">
-  <img src="./Pictures/Info%20Tab.jpg" width="400"/>
+  <img src="../../Pictures/Info%20Tab.jpg" width="400"/>
 </p>
 
 <p align="center">
-  <img src="./Pictures/Move%20Tab.jpg" width="400"/>
+  <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Move%20Tab.jpg" width="400"/>
 </p>
 
 <p align="center">
   <img src="./Pictures/pcb.png" width="400"/>
 </p>
-
-![CompletedAssembly](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/AssembledWithAnemometer.jpg)
-
-![PartialAssembly](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/IMG_20140806_150709.jpg)
-
-![Info](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Info%20Tab.png)
-
-![Move](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Move%20Tab.png)
-
-![PCB](https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/pcb.png)
 
