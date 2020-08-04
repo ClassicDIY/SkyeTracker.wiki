@@ -1,13 +1,26 @@
-This page describes the serialization protocol that the Bluetooth communication uses.
-
 The SkyeTracker device (e.g. Arduino or ESP32) uses Bluetooth to control system settings
 and send out updates to the Android SkyeTracker app.
+
+The phone with the SkyeTracker Android app must be paired to the SkyeTracker device prior to using the app.
+
+Hold the phone close to the SkyeTracker device during the pairing process.
+
+In the phone bluetooth settings, find and select the HC-06 device. If it asks you for a password, enter 1234.
+
+Once the pairing process is complete, launch the SkyeTracker app, the LED on the SkyeTracker will stop blinking when it connects.
+
+The SkyeTracker must be configured with the location, DateTime and Limits via the Android App.
+
+
 
 ## SkyeTracker app
 
 <a href='https://play.google.com/store/apps/details?id=com.skye.skyetracker&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width=200/></a>
 
 <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Move%20Tab.png" alt="SkyeTracker App" width="400">
+
+
+This rest of this page describes the serialization protocol that the Bluetooth communication uses.
 
 ## Configuration
 
