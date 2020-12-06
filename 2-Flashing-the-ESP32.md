@@ -44,4 +44,4 @@ The flasher tool will launch your default browser with the SkyeTracker home page
     <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher6.PNG>    
 </p>
 
-An alternative method of setting the Wifi SSID/Pasword is described in the following video <todo>
+An alternative method of setting the Wifi SSID/Pasword is described in the following [video](https://youtu.be/UizAb0vZQTw)
