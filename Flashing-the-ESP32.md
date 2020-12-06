@@ -44,16 +44,4 @@ The flasher tool will launch your default browser with the SkyeTracker home page
     <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher6.PNG>    
 </p>
 
-Click on 'configure page' and sign in using Username: admin and Password: SkyeTracker
-
-<p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher7.PNG>    
-</p>
-
-Set the AP password (can re-use SkyeTracker)
-
-<p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/SetupPage.PNG>    
-</p>
-
-Hit Apply and reset your device. 
+An alternative method of setting the Wifi SSID/Pasword is described in the following video <todo>
