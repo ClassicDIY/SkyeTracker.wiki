@@ -30,7 +30,5 @@ There are implementations for both [Arduino](https://github.com/ClassicDIY/SkyeT
   <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Move%20Tab.png" width="400"/>
 </p>
 
-<p align="center">
-  <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/pcb.png" width="400"/>
-</p>
+
 
