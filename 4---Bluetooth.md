@@ -11,6 +11,8 @@ Once the pairing process is complete, launch the SkyeTracker app.
 
 The SkyeTracker must be configured with the location, DateTime and Limits via the Android App.
 
+Here is a short [video](https://youtu.be/4cp_qpdquSk)on how to pair the SkyeTracker to an android device.
+
 
 
 ## SkyeTracker app
