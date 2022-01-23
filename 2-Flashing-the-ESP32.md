@@ -1,7 +1,7 @@
 # Flashing the ESP32 with the SkyeTracker firmware
 
 <p align="center">
-<img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/pictures/ESP32-pinout-mapping.png width=500>
+<img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/ESP32-pinout-mapping.png width=500>
 </p>
 
 Connect your ESP32 device to a USB port on your PC.
