@@ -5,7 +5,7 @@ The phone with the SkyeTracker Android app must be paired to the SkyeTracker dev
 
 Hold the phone close to the SkyeTracker device during the pairing process.
 
-In the phone bluetooth settings, find and select the HC-06 device. If it asks you for a password, enter 1234.
+In the phone bluetooth settings, find and select the **HC-06** device. If it asks you for a password, enter 1234.
 
 Once the pairing process is complete, launch the SkyeTracker app.
 
