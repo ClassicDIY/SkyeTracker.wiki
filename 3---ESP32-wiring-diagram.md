@@ -4,7 +4,7 @@ This page describes the ESP32 version of the SkyeTracker system.
 
 You'll need the following parts:
 
-- [ESP32 board](https://www.amazon.ca/Development-Wireless-Module-Bluetooth-Arduino/dp/B07HG5XHLB/ref=sr_1_7?crid=2TVCRO81CV0D4&keywords=esp32+development+board&qid=1580566571&sprefix=esp32%2Caps%2C367&sr=8-7)
+- [ESP32 board](https://www.amazon.ca/Development-Wireless-Module-Bluetooth-Arduino/dp/B07HG5XHLB/ref=sr_1_7)
 - 2 x [Linear Actuator](https://www.amazon.com/ECO-WORTHY-330lbs-Tracker-Actuator-Multi-function/dp/B00NM8H5SW/ref=sr_1_1_sspa)
 - [Dual DC Motor Driver Board H-Bridge](https://www.aliexpress.com/item/32821835744.html?spm=a2g0o.productlist.0.0.1e817501MJYbYr&algo_pvid=a486cb93-3348-4bdd-9e9e-e138d92e8bbc&algo_expid=a486cb93-3348-4bdd-9e9e-e138d92e8bbc-28&btsid=0ab6d70515842269997617572e56f1&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) or [BTS7960 H-Bridge Motor Driver](https://www.amazon.com/HiLetgo-BTS7960-Driver-Arduino-Current/dp/B00WSN98DC/ref=sr_1_1_sspa)
 - [Anemometer Wind Speed Sensor](https://www.adafruit.com/product/1733) (Optional)
