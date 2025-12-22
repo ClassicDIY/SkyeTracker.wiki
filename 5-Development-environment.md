@@ -4,4 +4,4 @@ Here is a short video of the installation of [Visual Studio Code](https://youtu.
 
 Visual Studio Code is available [here](https://code.visualstudio.com/download).
 
-Once you have downloaded and extracted the SkyeTracker project, use File->Open Folder to open either SkyeTracker->code->Arduino or SkyeTracker->code->ESP32
+Once you have downloaded and extracted the SkyeTracker project, use File->Open Folder to open the folder SkyeTracker->code->ESP32
