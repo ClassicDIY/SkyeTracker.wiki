@@ -12,7 +12,7 @@ go to the extracted folder in your download folder and run flasher.exe
 
 Press the Flash! button to start the flashing process.   
 <p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher1.PNG>    
+    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher1.png>    
 </p>
 
 Press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
