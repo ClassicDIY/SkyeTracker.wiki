@@ -34,7 +34,7 @@ The flasher tool will launch your default browser with the SkyeTracker home page
 </p>
 
 <p>
-Note: If your are prompted for a username/password when accessing the configuration page, use <b> User: admin Password: 12345678</b>
+Note: If your are prompted for a username/password when accessing the settings page, use <b> User: admin Password: 12345678</b>
 </p>
 
 An alternative method of setting the Wifi SSID/Pasword is described in the following [video](https://youtu.be/UizAb0vZQTw)
