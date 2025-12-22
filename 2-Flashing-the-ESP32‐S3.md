@@ -1,10 +1,10 @@
-# Flashing the ESP32 with the SkyeTracker firmware from a Windows PC
+# Flashing the ESP32-S3 with the SkyeTracker firmware from a Windows PC
 
 <p align="center">
-<img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/ESP32-pinout-mapping.png width=500>
+<img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/ESP32-S3.png width=500>
 </p>
 
-Connect your ESP32 device to a USB port on your PC.
+Connect your ESP32-S3 device to a USB port on your PC.
 
 Download firmware.zip from https://github.com/ClassicDIY/SkyeTracker/releases and extract the content into your download folder
 
@@ -30,11 +30,11 @@ Press Setup WIFI and enter your wifi SSID and password
 The flasher tool will launch your default browser with the SkyeTracker home page.
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher6.PNG>    
+    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/V3_Settings.PNG>    
 </p>
 
 <p>
-Note: If your are prompted for a username/password when accessing the configuration page, use <b> User: admin Password: SkyeTracker</b>
+Note: If your are prompted for a username/password when accessing the configuration page, use <b> User: admin Password: 12345678</b>
 </p>
 
 An alternative method of setting the Wifi SSID/Pasword is described in the following [video](https://youtu.be/UizAb0vZQTw)
