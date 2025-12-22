@@ -1,4 +1,4 @@
-# Flashing the ESP32-S3 with the SkyeTracker firmware from a Windows PC
+# Flashing the ESP32, ESP32-S3 or Lilygo T-Relay-S3 with the SkyeTracker firmware from a Windows PC
 
 <p align="center">
 <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/ESP32-S3.png width=500>
