@@ -12,7 +12,7 @@ go to the extracted folder in your download folder and run flasher.exe
 
 Press the Flash! button to start the flashing process.   
 <p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher1.png>    
+    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher1.PNG>    
 </p>
 
 Press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
@@ -27,10 +27,10 @@ Press Setup WIFI and enter your wifi SSID and password
     <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher5.PNG>    
 </p>
 
-The flasher tool will launch your default browser with the SkyeTracker home page.
+The flasher tool will launch your default browser with the SkyeTracker home page, select 'Settings' for the initial setup.
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/V3_Settings.PNG>    
+    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/V3_Settings.png>    
 </p>
 
 <p>
