@@ -6,35 +6,154 @@
 
 Connect your ESP32-S3 device to a USB port on your PC.
 
-Download firmware.zip from https://github.com/ClassicDIY/SkyeTracker/releases and extract the content into your download folder
+Download firmware.zip from https://github.com/ClassicDIY/SkyeTracker/releases and extract the content into a folder.
 
-go to the extracted folder in your download folder and run flasher.exe
+# 📘 Flashing Prerequisites for Windows Users
 
-Press the Flash! button to start the flashing process.   
-<p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher1.PNG>    
-</p>
+To flash your ESP32‑S3 device using the command below:
 
-Press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
+```
+python -m esptool write_flash -z --flash_mode qio --verify ^
+  0x1000 .\bootloader.bin ^
+  0x8000 .\partitions.bin ^
+  0x10000 .\firmware.bin
+```
 
-<p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher3.PNG>    
-</p>
+…your Windows PC must meet the following requirements.
 
-Press Setup WIFI and enter your wifi SSID and password
+---
 
-<p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Flasher5.PNG>    
-</p>
+## 🧩 1. Install Python (3.8 or Newer)
 
-The flasher tool will launch your default browser with the SkyeTracker home page, select 'Settings' for the initial setup.
+The flashing command uses:
 
-<p align="center">
-    <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/V3_Settings.png>    
-</p>
+```
+python -m esptool
+```
 
-<p>
-Note: If your are prompted for a username/password when accessing the settings page, use <b> User: admin Password: 12345678</b>
-</p>
+So Python must be installed and available in your system PATH.
 
-An alternative method of setting the Wifi SSID/Pasword is described in the following [video](https://youtu.be/UizAb0vZQTw)
+### ✔ Check if Python is installed
+
+Open **Command Prompt** and run:
+
+```
+python --version
+```
+
+If you see a version number, Python is installed.
+
+### ✔ If Python is not installed
+
+Download it from:
+
+https://www.python.org/downloads/windows/
+
+During installation, ensure you check:
+
+**☑ Add Python to PATH**
+
+---
+
+## 🧩 2. Install esptool
+
+esptool is the utility that communicates with the ESP32‑S3 bootloader.
+
+Install it using pip:
+
+```
+pip install esptool
+```
+
+### ✔ Verify installation
+
+```
+python -m esptool version
+```
+
+If it prints a version number, esptool is installed correctly.
+
+---
+
+## 🧩 3. Install USB Drivers (If Needed)
+
+### ✔ ESP32‑S3 (USB‑CDC)
+
+Most ESP32‑S3 boards work on Windows 10/11 **without drivers**.
+
+If the device does not appear as a COM port, install:
+
+**Espressif USB JTAG/CDC Driver**  
+https://www.espressif.com/en/support/download/other-tools
+
+## 🧩 4. Confirm the Device Appears as a COM Port
+
+Your ESP32‑S3 must show up in Windows as a COM port.
+
+### ✔ Check in Device Manager
+
+Open:
+
+**Device Manager → Ports (COM & LPT)**
+
+Look for something like:
+
+- `USB Serial Device (COM30)`
+- `USB JTAG/CDC (COM7)`
+- `Silicon Labs CP210x (COM5)`
+
+---
+
+## 🧩 5. Open Command Prompt in the Correct Folder
+
+You must run the command **from the folder containing the .bin files**.
+
+### ✔ How to do this
+
+- Right‑click inside the folder → **Open in Terminal**  
+or  
+- Shift + Right‑click → **Open PowerShell window here**
+
+---
+
+## 🧩 6. Use a USB Cable That Supports Data
+
+Some USB‑C and micro‑USB cables are **charge‑only**.
+
+If the device does not appear as a COM port:
+
+- Try a different cable  
+- Preferably one known to support data transfer
+
+---
+
+## 🧩 7. Put the Device in Bootloader Mode (If Required)
+
+Most ESP32‑S3 boards enter bootloader mode automatically.
+
+If yours does not:
+
+1. Hold **BOOT**  
+2. Press **RESET**  
+3. Release **BOOT**
+
+---
+
+# 🎯 Summary Checklist
+
+| Requirement | Why it matters |
+|------------|----------------|
+| Python installed | Needed to run esptool |
+| esptool installed | Provides flashing commands |
+| USB drivers installed | Allows Windows to detect the device |
+| COM port visible | Required for communication |
+| Three .bin files present | Bootloader, partitions, firmware |
+| Terminal opened in correct folder | Ensures file paths work |
+| Data‑capable USB cable | Ensures reliable flashing |
+| Bootloader mode (if needed) | Allows esptool to connect |
+
+---
+
+
+
+
