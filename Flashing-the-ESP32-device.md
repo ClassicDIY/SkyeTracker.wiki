@@ -13,7 +13,7 @@ Download firmware.zip from https://github.com/ClassicDIY/SkyeTracker/releases an
 To flash your ESP32‑S3 device using the command below:
 
 ```
-python -m esptool write_flash -z --flash_mode qio --verify 0x1000 .\bootloader.bin 0x8000 .\partitions.bin 0x10000 .\firmware.bin
+python -m esptool write_flash -z --flash_mode qio --verify 0x0 .\bootloader.bin 0x8000 .\partitions.bin 0x10000 .\firmware.bin
 ```
 
 …your Windows PC must meet the following requirements.
