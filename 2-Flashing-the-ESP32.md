@@ -1,4 +1,4 @@
-# Flashing the ESP32 with the SkyeTracker firmware from a Windows 10 PC
+# Flashing the ESP32 with the SkyeTracker firmware from a Windows PC
 
 <p align="center">
 <img src=https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/ESP32-pinout-mapping.png width=500>
