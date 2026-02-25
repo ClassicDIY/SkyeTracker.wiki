@@ -10,7 +10,7 @@ The project uses a pair of linear actuators to move a set of solar panels so tha
 
 Support for an anemometer is included to detect high winds speeds that will move the array to a horizontal position to avoid wind damage.
 
-There are implementations for both [ESP32](https://github.com/ClassicDIY/SkyeTracker/wiki/3---ESP32-wiring-diagram) and Lilygo T-Relay-S3 devices.
+There are implementations for both [ESP32](https://github.com/ClassicDIY/SkyeTracker/wiki/4---ESP32-wiring-diagram) and Lilygo T-Relay-S3 devices.
 
 ## Images
 
