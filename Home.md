@@ -21,7 +21,7 @@ There are implementations for both [ESP32](https://github.com/ClassicDIY/SkyeTra
 <p align="center">
   <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/IMG_20140806_150709.jpg" width="400">
 </p>
-
+<p> In AP mode, browse 192.168.4.1 to access the configuration page </p>
 <p align="center">
   <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/V3_HomePage.png" width="400"/>
 </p>
