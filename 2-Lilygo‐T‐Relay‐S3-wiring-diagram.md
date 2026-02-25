@@ -10,5 +10,10 @@ You'll need the following parts:
 
 
 <p align="center">
-  <img src="./Pictures/Lilygo_T-Relay_S3.png" width="800">
+  <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Lilygo_T-Relay_S3.png" width="800"/>
+</p>
+
+Anemometer connects to IO1 (pin 13 of external cascade connector)
+<p align="center">
+  <img src="https://github.com/ClassicDIY/SkyeTracker/blob/master/Pictures/Lilygo-external_cascade-pinout.png" width="800"/>
 </p>
